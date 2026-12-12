@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
-  "changes": "Shop filter for completed parts and reworked research icons.\nAnomaly tickets you can inspect, activate or discard, with new research and screen effects.\nGeneration III coolant animation and redesigned paper intake for all five generations.\nClearer machine audio, improved bill animations and a visible balance display.",
-  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.2/Money-Factory-0.2-Windows-x64.zip"
+  "version": "0.3",
+  "changes": "Printer status light across all five generations: green for ready, amber for low paper and red for a full tray.\nPrinting stops when paper runs out, including manual printing.\nBanknotes have a shared emblem and change color with their value. Large balances use compact suffixes.\nNew visual effects for Recursive Cycle, Extradimensional Head, Infinite Denomination and the Singularity finale.\nImproved print button sound and prestige audio timing.",
+  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3/Money-Factory-0.3-Windows-x64.zip"
 }
