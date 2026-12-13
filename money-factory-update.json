@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
-  "changes": "Printer status light across all five generations: green for ready, amber for low paper and red for a full tray.\nPrinting stops when paper runs out, including manual printing.\nBanknotes have a shared emblem and change color with their value. Large balances use compact suffixes.\nNew visual effects for Recursive Cycle, Extradimensional Head, Infinite Denomination and the Singularity finale.\nImproved print button sound and prestige audio timing.",
-  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3/Money-Factory-0.3-Windows-x64.zip"
+  "version": "0.3.1",
+  "changes": "Reworked banknote flow and landing, with a readable tray capacity display.\nResearch tree fits the screen width, and the workshop now has an FPS counter.\nUpdated Generation IV assembly and the Recursive Cycle, Extradimensional Head and Infinite Denomination effects.\nRebuilt the Singularity finale. Prestige rewards persist, and gold tickets can add debt after the ending.\nReworked telephone voice and timing.",
+  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.1/Money-Factory-0.3.1-Windows-x64.zip"
 }
