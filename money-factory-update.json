@@ -1,5 +1,7 @@
 {
-  "version": "0.3.1",
-  "changes": "Reworked banknote flow and landing, with a readable tray capacity display.\nResearch tree fits the screen width, and the workshop now has an FPS counter.\nUpdated Generation IV assembly and the Recursive Cycle, Extradimensional Head and Infinite Denomination effects.\nRebuilt the Singularity finale. Prestige rewards persist, and gold tickets can add debt after the ending.\nReworked telephone voice and timing.",
-  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.1/Money-Factory-0.3.1-Windows-x64.zip"
+  "version": "0.3.2",
+  "changes": "The Windows updater can now download, verify and install future versions in place, then relaunch the game. Existing saves carry over. First-time upgrade: close the game and replace Money Factory.exe in your existing folder with the downloaded EXE.",
+  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.2/Money-Factory-0.3.2-Windows-x64.exe",
+  "installer_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.2/Money-Factory-0.3.2-Windows-x64.exe",
+  "installer_sha256": "d91f6773ac411502e85484ae7aafae56058276fab7a97099bba014e61c990b0c"
 }
