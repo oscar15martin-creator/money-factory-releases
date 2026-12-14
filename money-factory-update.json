@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
-  "changes": "The Windows updater can now download, verify and install future versions in place, then relaunch the game. Existing saves carry over. First-time upgrade: close the game and replace Money Factory.exe in your existing folder with the downloaded EXE.",
-  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.2/Money-Factory-0.3.2-Windows-x64.exe",
-  "installer_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.2/Money-Factory-0.3.2-Windows-x64.exe",
-  "installer_sha256": "d91f6773ac411502e85484ae7aafae56058276fab7a97099bba014e61c990b0c"
+  "version": "0.3.3",
+  "changes": "New\n• Back to main menu from Settings and from the ending credits.\n• Generation V has a double-ring gravity lens that warps the workshop behind the reactor.\n• The Extradimensional Head opens a rift on each print cycle. Several can overlap across 30 locations, with a new spatial sound.\n\nImproved\n• Recursive Cycle pulses briefly distort different areas of the workshop.\n• Continue after the ending starts the next timeline and keeps your prestige progress.",
+  "download_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.3/Money-Factory-0.3.3-Windows-x64.exe",
+  "installer_url": "https://github.com/oscar15martin-creator/money-factory-releases/releases/download/v0.3.3/Money-Factory-0.3.3-Windows-x64.exe",
+  "installer_sha256": "52010577e532f4c654574df84fb33214666fa44571e13104df9e0461aec49ad3"
 }
